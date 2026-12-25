@@ -48,7 +48,7 @@ Full 16-color ANSI palette in [`palette.txt`](palette.txt).
   `omarchy theme set browser` (the policy write needs sudo). For full
   toolbar/tab colors, enable **Use GTK** in the browser's appearance settings —
   Chromium picks up this theme's GTK CSS.
-- **Neovim** — self-contained `neovim.lua` colorscheme (no plugin dependency).
+- **Neovim** — generated from `colors.toml` by Omarchy 4's theme pipeline.
 - **btop, Zed/VS Code, Helix** — generated from `colors.toml`.
 
 ## Wallpapers
