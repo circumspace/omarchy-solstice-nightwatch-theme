@@ -8,10 +8,10 @@ mode = "dark"
 # Surface  #23223A  slightly lighter dark purple window bodies
 # Rose     #C96A8A  brighter screen-calibrated rose for active / selection
 #
-# ANSI palette in canonical color0..color15 form; the resolver maps color1..6
-# / color9..14 back to the semantic names the templates consume. The greens are
-# deliberately rose-purple derived (#998799 / #A386A3), not CDE-terminal sage,
-# so the palette stays within the violet/rose family.
+# The semantic keys below are the single source of truth; the resolver derives
+# the canonical color0..color15 ANSI slots from them, exactly like the stock
+# themes. The greens are deliberately rose-purple derived (#998799 / #A386A3),
+# not CDE-terminal sage, so the palette stays within the violet/rose family.
 
 # ── Structure ────────────────────────────────────────────────────────────────
 accent               = "#C96A8A"
@@ -39,9 +39,8 @@ muted                = "#8A8A9A"
 orange               = "#DE6B2B"
 brown                = "#A28867"
 
-# Semantic names the templates consume, spelled out so `omarchy agent look
-# theme` and the theme contract read the same palette the resolver derives
-# from color0..color15 below. Same values, no visual change.
+# Semantic colors the templates consume (the resolver derives the canonical
+# color0..color15 ANSI slots from these).
 red                  = "#DC6E6E"
 yellow               = "#D4B04B"
 green                = "#998799"
@@ -59,20 +58,3 @@ bright_magenta       = "#D48AA0"
 hyprland_active_border   = "#C96A8A"
 hyprland_inactive_border = "#363450"
 
-# ── ANSI 16-color palette (canonical) ──────────────────────────────────────
-color0  = "#23223A"   # black   (surface — background)
-color1  = "#DC6E6E"   # red
-color2  = "#998799"   # green   (rose-purple, not sage)
-color3  = "#D4B04B"   # yellow
-color4  = "#6F8DBA"   # blue
-color5  = "#CC7190"   # magenta (rose, lightened for 4.5:1)
-color6  = "#6A9A9A"   # cyan
-color7  = "#EDEBE7"   # white   (cream — foreground)
-color8  = "#8A8A9A"   # br black  (muted)
-color9  = "#E26969"   # br red
-color10 = "#A386A3"   # br green  (rose-purple)
-color11 = "#E0B85A"   # br yellow
-color12 = "#6A8DC0"   # br blue
-color13 = "#D48AA0"   # br magenta
-color14 = "#7AAAAA"   # br cyan
-color15 = "#FFFFFF"   # br white  (bright foreground)
