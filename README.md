@@ -6,7 +6,7 @@ and a brighter rose accent, after the modern **NsCDE** dark look.
 
 ## Preview
 
-![Solstice Nightwatch](screenshots/nightwatch.png)
+![Solstice Nightwatch](preview.png)
 
 ## Install
 
@@ -35,14 +35,12 @@ git clone https://github.com/circumspace/omarchy-solstice-nightwatch-theme \
 
 Terminal greens are deliberately rose-purple (`#998799` / `#A386A3`) rather than
 CDE sage, keeping the whole palette within the violet/rose family.
-Full 16-color ANSI palette in [`palette.txt`](palette.txt).
 
 ## What's themed
 
 - **Hyprland** — bright rose active border (`#C96A8A`), purple inactive border.
-- **GTK 3 / GTK 4** — chrome + rose selection overrides; sharp CDE corners.
-  GTK loads user CSS once at startup, so **restart** GTK apps after switching
-  *into or out of* this theme for colors to take.
+- **GTK 3 / GTK 4** — chrome + rose selection via the generated templates;
+  colors follow `colors.toml` like the stock themes.
 - **Terminal** — Ghostty / Alacritty / Kitty / foot palettes from `colors.toml`.
 - **Browser chrome** — `chromium.theme` sets the frame tint; apply with
   `omarchy theme set browser` (the policy write needs sudo). For full
@@ -60,11 +58,8 @@ CircuitBoards, Lattice, PinStripe, RicePaper, RakedSand, Wooly, Ankh**.
 Regenerate them with
 [circumspace/scripts `gen-cde-wallpapers`](https://github.com/circumspace/scripts).
 
-![Solstice Nightwatch backgrounds](backgrounds.jpg)
-
 ## Provenance & credits
 
-- Source screenshots: NsCDE dark desktop captures (see [`palette.txt`](palette.txt)).
 - NsCDE: https://github.com/NsCDE/NsCDE
 
 ## Related
