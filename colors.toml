@@ -1,27 +1,10 @@
 mode = "dark"
 
-# Solstice Nightwatch — dark companion to Solstice Daylight.
-# Derived from NsCDE dark screenshots (cewycor8aqw41.png / maxresdefault.jpg).
-#
-# Canvas   #1A1A2E  dark violet-black terminal / document background
-# Chrome   #2D2B44  dark purple panels, bars, menubars
-# Surface  #23223A  slightly lighter dark purple window bodies
-# Rose     #C96A8A  brighter screen-calibrated rose for active / selection
-#
-# The semantic keys below are the single source of truth; the resolver derives
-# the canonical color0..color15 ANSI slots from them, exactly like the stock
-# themes. The greens are deliberately rose-purple derived (#998799 / #A386A3),
-# not CDE-terminal sage, so the palette stays within the violet/rose family.
-
-# ── Structure ────────────────────────────────────────────────────────────────
-accent               = "#C96A8A"
-# `selection` is the highlight the generated apps measure foreground against
-# (btop, fcitx5, hermes, t3code, the generated Neovim spec): a 25% rose wash
-# of the surface, so cream ink on it reads at 9.2:1 and the rose accent still
-# stands out at 3.1:1. Terminals and GTK keep the screen-calibrated rose via
-# selection_background/selection_foreground below.
-selection            = "#4C344E"
-selection_background = "#C96A8A"
+# Solstice Nightwatch — NsCDE dark screenshot study: violet surfaces, rose focus and sage additions.
+# btop uses accent on selection. Terminals use the explicit selection pair.
+accent               = "#F497B5"
+selection            = "#503951"
+selection_background = "#DC7D9D"
 selection_foreground = "#1A1A2E"
 
 background           = "#23223A"
@@ -35,26 +18,21 @@ light_foreground     = "#B4B0C0"
 bright_foreground    = "#FFFFFF"
 muted                = "#8A8A9A"
 
-# Semantic colors without a color0..color15 slot.
-orange               = "#DE6B2B"
-brown                = "#A28867"
-
-# Semantic colors the templates consume (the resolver derives the canonical
-# color0..color15 ANSI slots from these).
+# Bright variants use lighter ink on dark surfaces.
+orange               = "#DE783C"
+brown                = "#B99573"
 red                  = "#DC6E6E"
 yellow               = "#D4B04B"
-green                = "#998799"
-cyan                 = "#6A9A9A"
-blue                 = "#6F8DBA"
-magenta              = "#CC7190"
-bright_red           = "#E26969"
-bright_yellow        = "#E0B85A"
-bright_green         = "#A386A3"
-bright_cyan          = "#7AAAAA"
-bright_blue          = "#6A8DC0"
-bright_magenta       = "#D48AA0"
+green                = "#8CB497"
+cyan                 = "#6DABA9"
+blue                 = "#819ECE"
+magenta              = "#C58EBC"
+bright_red           = "#FF9891"
+bright_yellow        = "#F6D77B"
+bright_green         = "#B3DDA9"
+bright_cyan          = "#94DAD1"
+bright_blue          = "#AAC7FC"
+bright_magenta       = "#EDA9D9"
 
-# ── Hyprland borders ───────────────────────────────────────────────────────
-hyprland_active_border   = "#C96A8A"
+hyprland_active_border = "#DC7D9D"
 hyprland_inactive_border = "#363450"
-
