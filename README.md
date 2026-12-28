@@ -1,12 +1,8 @@
 # Solstice — Nightwatch
 
-The **dark** companion to [Solstice Daylight](https://github.com/circumspace/omarchy-solstice-daylight-theme):
-a Solaris CDE-inspired Omarchy theme rendered in violet-black with purple chrome
-and a brighter rose accent, after the modern **NsCDE** dark look.
+A dark violet desktop inspired by [NsCDE](https://github.com/NsCDE/NsCDE). Rose marks the focused window. Sage marks additions in a diff, so you can distinguish them from both deletions and highlights.
 
-## Preview
-
-![Solstice Nightwatch](preview.png)
+![Solstice Nightwatch with Neovim, btop, a terminal and Folio on the violet and shaded sage Solyaris wallpaper](preview.png)
 
 ## Install
 
@@ -14,57 +10,38 @@ and a brighter rose accent, after the modern **NsCDE** dark look.
 omarchy theme install https://github.com/circumspace/omarchy-solstice-nightwatch-theme
 ```
 
-Then select **Solstice Nightwatch** from the Omarchy theme picker.
-
-Or manually:
+Select **Solstice Nightwatch** in the theme picker. For a manual install, clone the repository instead:
 
 ```bash
-git clone https://github.com/circumspace/omarchy-solstice-nightwatch-theme \
-  ~/.config/omarchy/themes/solstice-nightwatch
+git clone https://github.com/circumspace/omarchy-solstice-nightwatch-theme ~/.config/omarchy/themes/solstice-nightwatch
+omarchy theme set solstice-nightwatch
 ```
 
 ## Palette
 
-| Role | Hex |
-|------|-----|
-| Canvas (terminal, docs) | `#1A1A2E` |
-| Chrome (panels, bars) | `#2D2B44` |
-| Surface (window bodies) | `#23223A` |
-| Rose (selection, active) | `#C96A8A` |
-| Ink (foreground) | `#EDEBE7` |
+| Role | Color |
+| --- | --- |
+| Canvas | `#23223A` |
+| Body text | `#EDEBE7` |
+| Focused window and terminal selection | `#DC7D9D` |
+| Selected terminal text | `#1A1A2E` |
+| Inactive window | `#363450` |
+| Prompts and btop selected text | `#F497B5` |
+| btop selected row | `#503951` |
 
-Terminal greens are deliberately rose-purple (`#998799` / `#A386A3`) rather than
-CDE sage, keeping the whole palette within the violet/rose family.
+Omarchy generates the terminal, editor and shell palettes from [`colors.toml`](colors.toml). The six standard terminal hues and their six bright variants use lighter ink for emphasis. The lowest contrast among these twelve colors is 4.77:1 on the canvas. Selected text in btop has 4.86:1 contrast against its row.
 
-## What's themed
+## Wallpapers and bar
 
-- **Hyprland** — bright rose active border (`#C96A8A`), purple inactive border.
-- **GTK 3 / GTK 4** — chrome + rose selection via the generated templates;
-  colors follow `colors.toml` like the stock themes.
-- **Terminal** — Ghostty / Alacritty / Kitty / foot palettes from `colors.toml`.
-- **Browser chrome** — `chromium.theme` sets the frame tint; apply with
-  `omarchy theme set browser` (the policy write needs sudo). For full
-  toolbar/tab colors, enable **Use GTK** in the browser's appearance settings —
-  Chromium picks up this theme's GTK CSS.
-- **Neovim** — generated from `colors.toml` by Omarchy 4's theme pipeline.
-- **btop, Zed/VS Code, Helix** — generated from `colors.toml`.
+The preview shows **Solyaris** with the transparent top bar and four equally sized, undimmed windows. The theme leaves your bar layout, fonts, window corners and opacity settings alone.
 
-## Wallpapers
+The [eleven 6K wallpapers](backgrounds/) use [NsCDE](https://github.com/NsCDE/NsCDE) tile patterns at 8× scale. Their colors keep the clock, logo and workspace indicators visible through a clear bar. Cycle wallpapers with `omarchy theme bg next`. For a busy personal photo, try `omarchy bar background glassy` or `omarchy bar background opaque`. Use `omarchy bar background none` to return to a clear bar.
 
-Eleven procedurally-generated backdrops in `backgrounds/` (6K), rendered at
-an 8× tile scale from [NsCDE](https://github.com/NsCDE/NsCDE) XPM patterns and
-recolored to this palette: **Solyaris, Dune, Toronto, SandLight,
-CircuitBoards, Lattice, PinStripe, RicePaper, RakedSand, Wooly, Ankh**.
-Regenerate them with
-[circumspace/scripts `gen-cde-wallpapers`](https://github.com/circumspace/scripts).
+Captured with [Omarchy Theme Photograph](https://github.com/andreas-bylund/omarchy-theme-photograph).
 
-## Provenance & credits
+## Other Solstice themes
 
-- NsCDE: https://github.com/NsCDE/NsCDE
-
-## Related
-
-- **[Solstice Daylight](https://github.com/circumspace/omarchy-solstice-daylight-theme)** — the light variant.
+[Crimson](https://github.com/circumspace/omarchy-solstice-crimson-theme) · [Daylight](https://github.com/circumspace/omarchy-solstice-daylight-theme) · [Reef](https://github.com/circumspace/omarchy-solstice-reef-theme) · [Duskwatch](https://github.com/circumspace/omarchy-solstice-duskwatch-theme)
 
 ## License
 
